@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "q2-bugbase"
+version = "0.1.0"
+description = "Official QIIME 2 plugin for BugBase microbial high-level phenotype prediction."
+readme = "README.md"
+authors = [
+    { name = "LaBiOmics / UMC", email = "bioinformatics@labiomics.org" }
+]
+license = { text = "BSD-3-Clause" }
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: BSD License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+dependencies = [
+    "pandas>=1.3.0",
+    "biom-format>=2.1.10"
+]
+
+[project.urls]
+Homepage = "https://github.com/LaBiOmics/q2-bugbase"
+Documentation = "https://github.com/LaBiOmics/q2-bugbase/blob/main/README.md"
+Repository = "https://github.com/LaBiOmics/q2-bugbase.git"
+Issues = "https://github.com/LaBiOmics/q2-bugbase/issues"
+
+[project.entry-points."qiime2.plugins"]
+q2-bugbase = "q2_bugbase.plugin_setup:plugin"
+
+[project.scripts]
+q2-bugbase-check = "q2_bugbase._check:check_environment"
+
+[tool.setuptools.package-data]
+q2_bugbase = ["data/*.tsv.gz"]
+

@@ -1,0 +1,17 @@
+name: bugbase
+short_description: "QIIME 2 plugin for BugBase high-level microbial phenotype prediction."
+description: |
+  q2-bugbase is an official QIIME 2 plugin designed for predicting microbial high-level phenotypes 
+  (Gram staining, oxygen tolerance, mobile genetic elements, spore formation, pathogenicity, and stress tolerance) 
+  directly from 16S rRNA gene profiles and taxonomy artifacts.
+framework_version: "2026.1"
+version: "0.1.0"
+source_url: "https://github.com/LaBiOmics/q2-bugbase"
+py_packages:
+  - q2_bugbase
+plugin_type: "method_and_visualizer"
+authors:
+  - "LaBiOmics / UMC"
+license: "BSD-3-Clause"
+citations:
+  - "Ward T et al. (2017) BugBase: Predict microbiome phenotypes from 16S rRNA gene sequences. bioRxiv: 133926."

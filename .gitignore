@@ -1,0 +1,15 @@
+*.pyc
+__pycache__/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+*.swp
+*.swo
+.DS_Store
+*.qza
+*.qzv
+
