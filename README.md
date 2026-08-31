@@ -1,7 +1,5 @@
 # q2-bugbase: QIIME 2 Plugin for BugBase Microbial Phenotype Prediction
 
-[![PyPI version](https://img.shields.io/pypi/v/q2-bugbase.svg)](https://pypi.org/project/q2-bugbase/)
-[![Bioconda](https://img.shields.io/badge/bioconda-q2--bugbase-blue.svg)](https://bioconda.github.io/recipes/q2-bugbase/README.html)
 [![QIIME 2 Library](https://img.shields.io/badge/QIIME%202%20Library-bugbase-purple.svg)](https://library.qiime2.org)
 [![Build Status](https://github.com/LaBiOmics/q2-bugbase/actions/workflows/ci.yml/badge.svg)](https://github.com/LaBiOmics/q2-bugbase/actions)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
@@ -70,22 +68,7 @@ By integrating reference genome probabilities from the IMG/NCBI databases and im
 
 ## 💻 Installation
 
-### Option 1: Via Conda / Mamba (Recommended)
-
-Ensure your QIIME 2 environment is active before installing:
-
-```bash
-conda activate qiime2-amplicon-2024.10  # or your active QIIME 2 environment
-conda install -c bioconda -c conda-forge q2-bugbase
-```
-
-### Option 2: Via PyPI
-
-```bash
-pip install q2-bugbase
-```
-
-### Option 3: From Source (Development Version)
+Install `q2-bugbase` directly from source inside your active QIIME 2 environment:
 
 ```bash
 git clone https://github.com/LaBiOmics/q2-bugbase.git

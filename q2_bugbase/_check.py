@@ -18,14 +18,12 @@ def check_environment() -> bool:
         print(f"✓ Hash lookup tables indexed for ranks: {', '.join(rank_lookups.keys())}")
     except Exception as e:
         print(f"❌ Failed to load BugBase database: {e}")
-        return False
+        sys.exit(1)
 
     print("===============================================================")
     print("[ SUCCESS ] q2-bugbase environment is 100% ready for production!")
     print("===============================================================")
-    return True
 
 if __name__ == "__main__":
-    success = check_environment()
-    sys.exit(0 if success else 1)
+    check_environment()
 
