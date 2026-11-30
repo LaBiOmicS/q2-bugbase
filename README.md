@@ -2,7 +2,7 @@
 
 [![QIIME 2 Library](https://img.shields.io/badge/QIIME%202%20Library-bugbase-purple.svg)](https://library.qiime2.org)
 [![Build Status](https://github.com/LaBiOmics/q2-bugbase/actions/workflows/ci.yml/badge.svg)](https://github.com/LaBiOmics/q2-bugbase/actions)
-[![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **Predict High-Level Microbial Phenotypes (Gram Staining, Oxygen Tolerance, Biofilm, Pathogenicity, Stress Tolerance) Directly in QIIME 2**  
 > Developed and maintained by **LaBiOmics / UMC (Bioinformatics & Microbiome Unit)**.  
@@ -219,6 +219,6 @@ If you use `q2-bugbase` in your research, please cite:
 
 ## ⚖️ License & Support
 
-- **License:** BSD 3-Clause License. See [LICENSE](LICENSE) for details.
+- **License:** MIT License. See [LICENSE](LICENSE) for details.
 - **Issue Tracker:** [https://github.com/LaBiOmics/q2-bugbase/issues](https://github.com/LaBiOmics/q2-bugbase/issues)
 - **Developed by:** LaBiOmics / UMC (Bioinformatics & Microbiome Unit)

@@ -10,12 +10,12 @@ readme = "README.md"
 authors = [
     { name = "LaBiOmics / UMC", email = "bioinformatics@labiomics.org" }
 ]
-license = { text = "BSD-3-Clause" }
+license = { text = "MIT" }
 classifiers = [
     "Development Status :: 4 - Beta",
     "Environment :: Console",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: BSD License",
+    "License :: OSI Approved :: MIT License",
     "Operating System :: POSIX :: Linux",
     "Operating System :: MacOS",
     "Programming Language :: Python :: 3",

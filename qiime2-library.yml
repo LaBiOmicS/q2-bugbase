@@ -12,6 +12,6 @@ py_packages:
 plugin_type: "method_and_visualizer"
 authors:
   - "LaBiOmics / UMC"
-license: "BSD-3-Clause"
+license: "MIT"
 citations:
   - "Ward T et al. (2017) BugBase: Predict microbiome phenotypes from 16S rRNA gene sequences. bioRxiv: 133926."

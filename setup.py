@@ -14,7 +14,7 @@ setup(
     description="Official QIIME 2 plugin for BugBase microbial high-level phenotype prediction.",
     long_description=long_desc,
     long_description_content_type="text/markdown",
-    license="BSD-3-Clause",
+    license="MIT",
     url="https://github.com/LaBiOmics/q2-bugbase",
     entry_points={
         'qiime2.plugins': ['q2-bugbase=q2_bugbase.plugin_setup:plugin'],
